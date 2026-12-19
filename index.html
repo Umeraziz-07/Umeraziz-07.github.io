@@ -553,6 +553,51 @@
     .interest-card h3 { margin: 0 0 10px; font-size: 1.12rem; letter-spacing: -0.015em; line-height: 1.3; }
     .interest-card p { margin: 0; color: var(--muted); line-height: 1.7; }
 
+    .career-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .career-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 26px;
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 0 1px var(--purple-soft), 0 0 18px var(--accent-soft);
+      transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .career-card:hover {
+      transform: translateY(-4px);
+      background: var(--card-hover-bg);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow), 0 0 18px var(--accent-soft);
+    }
+    .career-icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border: 1px solid var(--card-border);
+      margin-bottom: 16px;
+    }
+    .career-icon svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .career-card h3 { margin: 0 0 10px; font-size: 1.12rem; letter-spacing: -0.015em; line-height: 1.3; }
+    .career-card p { margin: 0; color: var(--muted); line-height: 1.7; }
+
     .contact-grid { grid-template-columns: 0.9fr 1.1fr; }
     .contact-list { list-style: none; margin: 18px 0 0; padding: 0; }
     .contact-list li { margin-top: 10px; }
@@ -644,7 +689,8 @@
     }
 
     @media (max-width: 1100px) {
-      .interest-grid { grid-template-columns: repeat(2, 1fr); }
+      .interest-grid,
+      .career-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (max-width: 860px) {
@@ -675,6 +721,7 @@
       .split,
       .skill-grid,
       .interest-grid,
+      .career-grid,
       .contact-grid { grid-template-columns: 1fr; }
       .profile-photo { justify-self: center; }
       .profile-photo img { width: min(220px, 70vw); }
@@ -686,7 +733,7 @@
         overflow-wrap: break-word;
       }
       section { padding: 64px 0; }
-      .panel, .card, .interest-card { padding: 22px; }
+      .panel, .card, .interest-card, .career-card { padding: 22px; }
       .footer-inner { align-items: flex-start; }
     }
 
@@ -700,9 +747,11 @@
       .menu-btn .bars::after { transition: none; }
       .reveal { transition: none; opacity: 1; transform: none; }
       .card,
-      .interest-card { transition: none; }
+      .interest-card,
+      .career-card { transition: none; }
       .card:hover,
-      .interest-card:hover { transform: none; }
+      .interest-card:hover,
+      .career-card:hover { transform: none; }
       .hero-glow,
       .caret { animation: none; }
     }
@@ -718,6 +767,7 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#career">Career Interests</a></li>
         <li><a href="#beyond">Beyond Work</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -919,6 +969,42 @@
             <span class="chip">Compliance testing</span>
             <span class="chip">Data visualization</span>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="career">
+      <p class="section-kicker">Direction</p>
+      <h2>Career Interests</h2>
+      <p class="section-intro">I am interested in opportunities that combine artificial intelligence, machine learning, and data analytics to solve real-world business problems. My goal is to continue developing my technical expertise and contribute to innovative, data-driven business solutions.</p>
+      <div class="career-grid">
+        <article class="career-card reveal">
+          <div class="career-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.2"></circle><circle cx="12" cy="6.5" r="2.2"></circle><circle cx="18" cy="12" r="2.2"></circle><circle cx="12" cy="17.5" r="2.2"></circle><path d="M7.8 10.6 10.4 8"></path><path d="M13.6 8 16.2 10.6"></path><path d="M16.2 13.4 13.6 16"></path><path d="M10.4 16 7.8 13.4"></path></svg>
+          </div>
+          <h3>Machine Learning</h3>
+          <p>Building models that learn from data and support clearer predictions and decisions.</p>
+        </article>
+        <article class="career-card reveal">
+          <div class="career-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"></rect><path d="M12 3v4"></path><path d="M12 17v4"></path><path d="M3 12h4"></path><path d="M17 12h4"></path><path d="M5.6 5.6 8 8"></path><path d="M16 16l2.4 2.4"></path><path d="M18.4 5.6 16 8"></path><path d="M8 16l-2.4 2.4"></path></svg>
+          </div>
+          <h3>Artificial Intelligence</h3>
+          <p>Applying AI tools and methods to practical business problems and workflows.</p>
+        </article>
+        <article class="career-card reveal">
+          <div class="career-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 19V9"></path><path d="M10 19V5"></path><path d="M16 19v-7"></path><path d="M22 19H2"></path></svg>
+          </div>
+          <h3>Data Analytics</h3>
+          <p>Using data to find patterns, answer questions, and support better business decisions.</p>
+        </article>
+        <article class="career-card reveal">
+          <div class="career-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="12" rx="2"></rect><path d="M8 20h8"></path><path d="M12 16.5V20"></path><path d="M7 12.5 10 9.5l2.5 2.5L17 8"></path></svg>
+          </div>
+          <h3>Business Intelligence</h3>
+          <p>Turning business data into reporting and insights that teams can act on.</p>
         </article>
       </div>
     </section>
