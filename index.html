@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Umer Aziz | AI & Data Analytics Professional</title>
+  <meta name="description" content="Portfolio of Umer Aziz, an AI and data analytics professional with experience in data analytics, database management, ESOP administration, and business operations.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050b18;
+      --bg-raised: #0a1428;
+      --card: #0e1a33;
+      --card-hover: #132445;
+      --ink: #f4f7fc;
+      --muted: #c5d3e6;
+      --faint: #a3b4cb;
+      --line: rgba(126, 176, 255, 0.28);
+      --accent: #4da3ff;
+      --accent-strong: #9cc6ff;
+      --accent-soft: rgba(77, 163, 255, 0.16);
+      --purple: #9b8cff;
+      --purple-soft: rgba(155, 140, 255, 0.14);
+      --shadow: 0 18px 40px rgba(1, 6, 16, 0.42);
+      --radius: 18px;
+      --nav-h: 72px;
+      --max: 1080px;
+      --nav-bg: rgba(5, 11, 24, 0.86);
+      --menu-bg: rgba(5, 11, 24, 0.97);
+      --panel-bg: linear-gradient(180deg, rgba(16, 28, 54, 0.96), rgba(10, 20, 40, 0.96));
+      --card-bg: linear-gradient(180deg, rgba(18, 32, 62, 0.96), rgba(12, 22, 44, 0.96));
+      --card-hover-bg: linear-gradient(180deg, rgba(22, 40, 74, 0.98), rgba(14, 26, 52, 0.98));
+      --card-border: rgba(126, 186, 255, 0.34);
+      --card-border-hover: rgba(156, 198, 255, 0.62);
+      --chip-bg: rgba(5, 11, 24, 0.42);
+      --input-bg: rgba(5, 11, 24, 0.55);
+      --footer-bg: rgba(5, 11, 24, 0.55);
+      --glow-1: rgba(77, 163, 255, 0.22);
+      --glow-2: rgba(155, 140, 255, 0.14);
+      --glow-3: rgba(77, 140, 255, 0.08);
+      --hero-glow-1: rgba(77, 163, 255, 0.28);
+      --hero-glow-2: rgba(155, 140, 255, 0.22);
+      --hero-glow-3: rgba(77, 150, 255, 0.12);
+      --btn-primary: linear-gradient(135deg, #4da3ff, #7d86ff);
+      --btn-primary-hover: linear-gradient(135deg, #74b6ff, #9a9cff);
+      --btn-ink: #04101f;
+      --focus: rgba(126, 186, 255, 0.7);
+      --photo-border: rgba(126, 186, 255, 0.55);
+      color-scheme: dark;
+    }
+
+    [data-theme="light"] {
+      --bg: #f4f7fb;
+      --bg-raised: #ffffff;
+      --card: #ffffff;
+      --card-hover: #eef4fb;
+      --ink: #102033;
+      --muted: #3a4d63;
+      --faint: #5a6d82;
+      --line: rgba(28, 74, 132, 0.16);
+      --accent: #1b6ad4;
+      --accent-strong: #1457b3;
+      --accent-soft: rgba(27, 106, 212, 0.1);
+      --purple: #5648c9;
+      --purple-soft: rgba(86, 72, 201, 0.1);
+      --shadow: 0 16px 34px rgba(16, 40, 74, 0.08);
+      --nav-bg: rgba(244, 247, 251, 0.9);
+      --menu-bg: rgba(255, 255, 255, 0.98);
+      --panel-bg: linear-gradient(180deg, #ffffff, #f7faff);
+      --card-bg: linear-gradient(180deg, #ffffff, #f6f9fd);
+      --card-hover-bg: linear-gradient(180deg, #ffffff, #eef4fb);
+      --card-border: rgba(27, 106, 212, 0.22);
+      --card-border-hover: rgba(27, 106, 212, 0.42);
+      --chip-bg: #f3f7fc;
+      --input-bg: #ffffff;
+      --footer-bg: rgba(255, 255, 255, 0.82);
+      --glow-1: rgba(27, 106, 212, 0.12);
+      --glow-2: rgba(86, 72, 201, 0.08);
+      --glow-3: rgba(27, 106, 212, 0.06);
+      --hero-glow-1: rgba(27, 106, 212, 0.14);
+      --hero-glow-2: rgba(86, 72, 201, 0.1);
+      --hero-glow-3: rgba(27, 106, 212, 0.08);
+      --btn-primary: linear-gradient(135deg, #1b6ad4, #5648c9);
+      --btn-primary-hover: linear-gradient(135deg, #2b7ae4, #6758d6);
+      --btn-ink: #ffffff;
+      --focus: rgba(27, 106, 212, 0.55);
+      --photo-border: rgba(27, 106, 212, 0.35);
+      color-scheme: light;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+      font-size: 1.0625rem;
+      background:
+        radial-gradient(980px 460px at 88% -12%, var(--glow-1), transparent 58%),
+        radial-gradient(760px 420px at -8% 16%, var(--glow-2), transparent 56%),
+        radial-gradient(640px 320px at 72% 88%, var(--glow-3), transparent 62%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+
+    a { color: inherit; }
+    h1, h2, h3, .brand, .title {
+      font-family: "Space Grotesk", Inter, sans-serif;
+    }
+
+    .skip {
+      position: absolute;
+      left: 16px;
+      top: -40px;
+      background: var(--accent);
+      color: var(--btn-ink);
+      padding: 8px 12px;
+      border-radius: 8px;
+      z-index: 30;
+    }
+    .skip:focus { top: 12px; }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      backdrop-filter: blur(16px);
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .brand span { color: var(--accent-strong); }
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      list-style: none;
+      margin: 0 0 0 auto;
+      padding: 0;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+      padding: 8px 12px;
+      border-radius: 999px;
+      transition: color 0.28s ease, background-color 0.28s ease, box-shadow 0.28s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--ink);
+      background: var(--accent-soft);
+    }
+    .nav-links a.active {
+      box-shadow: inset 0 0 0 1px var(--card-border), 0 0 16px rgba(77, 163, 255, 0.16);
+    }
+    .nav-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: 12px;
+    }
+    .theme-toggle,
+    .menu-btn {
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .theme-toggle svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .theme-toggle .icon-moon { display: none; }
+    [data-theme="light"] .theme-toggle .icon-sun { display: none; }
+    [data-theme="light"] .theme-toggle .icon-moon { display: block; }
+    .menu-btn {
+      display: none;
+    }
+    .menu-btn .bars,
+    .menu-btn .bars::before,
+    .menu-btn .bars::after {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: var(--ink);
+      position: relative;
+      transition: transform 0.22s ease, top 0.22s ease, background-color 0.22s ease;
+    }
+    .menu-btn .bars::before,
+    .menu-btn .bars::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+    .menu-btn .bars::before { top: -6px; }
+    .menu-btn .bars::after { top: 6px; }
+    .menu-btn[aria-expanded="true"] .bars { background: transparent; }
+    .menu-btn[aria-expanded="true"] .bars::before {
+      top: 0;
+      transform: rotate(45deg);
+    }
+    .menu-btn[aria-expanded="true"] .bars::after {
+      top: 0;
+      transform: rotate(-45deg);
+    }
+    .sr {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    main { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: auto;
+      display: grid;
+      align-content: start;
+      padding: 48px 0 28px;
+    }
+    .hero-glow {
+      position: absolute;
+      inset: -30% -12% -20%;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(460px 280px at 12% 28%, var(--hero-glow-1), transparent 68%),
+        radial-gradient(420px 260px at 88% 18%, var(--hero-glow-2), transparent 66%),
+        radial-gradient(340px 220px at 62% 88%, var(--hero-glow-3), transparent 70%);
+      animation: hero-drift 16s ease-in-out infinite alternate;
+    }
+    @keyframes hero-drift {
+      from { transform: translate3d(0, 0, 0) scale(1); }
+      to { transform: translate3d(-4%, 5%, 0) scale(1.08); }
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent-strong);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--purple));
+    }
+    h1 {
+      font-size: clamp(2.9rem, 7vw, 5.2rem);
+      line-height: 1.02;
+      margin: 0 0 18px;
+      letter-spacing: -0.035em;
+      font-weight: 700;
+    }
+    .title {
+      font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+      color: var(--accent-strong);
+      margin: 0 0 20px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.35;
+      min-height: 1.4em;
+    }
+    .typed { white-space: normal; }
+    .caret {
+      display: inline-block;
+      width: 2px;
+      height: 0.95em;
+      margin-left: 4px;
+      background: var(--accent-strong);
+      vertical-align: -0.08em;
+      animation: caret-blink 1s steps(1) infinite;
+    }
+    @keyframes caret-blink {
+      50% { opacity: 0; }
+    }
+    .lede {
+      max-width: 38rem;
+      color: var(--muted);
+      font-size: 1.125rem;
+      line-height: 1.75;
+      margin: 0 0 32px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 13px 20px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      font: inherit;
+    }
+    .btn-primary {
+      background: var(--btn-primary);
+      color: var(--btn-ink);
+      box-shadow: 0 0 18px rgba(77, 163, 255, 0.22);
+    }
+    .btn-primary:hover { background: var(--btn-primary-hover); }
+    .btn-ghost { border-color: var(--line); color: var(--ink); background: transparent; }
+    .btn-ghost:hover { border-color: var(--accent); box-shadow: 0 0 14px rgba(77, 163, 255, 0.12); }
+
+    section { padding: 88px 0; scroll-margin-top: 88px; }
+    .section-kicker {
+      color: var(--accent-strong);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: clamp(1.9rem, 3vw, 2.55rem);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      font-weight: 700;
+    }
+    .section-intro {
+      color: var(--muted);
+      max-width: 40rem;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      margin: 0 0 32px;
+    }
+
+    .about-grid,
+    .split,
+    .project-grid,
+    .skill-grid,
+    .contact-grid {
+      display: grid;
+      gap: 20px;
+    }
+    .about-grid { grid-template-columns: 1.4fr 0.8fr; }
+    .about-layout {
+      display: grid;
+      grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+    .profile-photo {
+      margin: 0;
+    }
+    .profile-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: var(--radius);
+      border: 1px solid var(--photo-border);
+      box-shadow: 0 0 0 4px rgba(77, 163, 255, 0.1), 0 0 18px rgba(155, 140, 255, 0.12), var(--shadow);
+    }
+    .panel {
+      background: var(--panel-bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .panel p { margin: 0 0 16px; color: var(--muted); line-height: 1.75; }
+    .panel p:last-child { margin-bottom: 0; }
+    .facts { display: grid; gap: 12px; }
+    .fact {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .fact:last-child { border-bottom: 0; padding-bottom: 0; }
+    .fact strong { display: block; font-size: 1rem; }
+    .fact span { color: var(--muted); font-size: 0.98rem; line-height: 1.55; }
+
+    .project-grid { grid-template-columns: repeat(2, 1fr); }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 26px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      box-shadow:
+        0 0 0 1px rgba(155, 140, 255, 0.08),
+        0 0 18px rgba(77, 163, 255, 0.1);
+      transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      background: var(--card-hover-bg);
+      border-color: var(--card-border-hover);
+      box-shadow:
+        0 0 0 1px rgba(155, 140, 255, 0.18),
+        0 0 26px rgba(77, 163, 255, 0.2),
+        0 16px 32px rgba(1, 6, 16, 0.32);
+    }
+    .tag {
+      align-self: flex-start;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-strong);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 14px;
+    }
+    .card h3 { margin: 0 0 10px; font-size: 1.28rem; letter-spacing: -0.02em; line-height: 1.25; }
+    .card p { margin: 0; color: var(--muted); line-height: 1.7; }
+    .card .spacer { flex: 1; }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .badge {
+      border: 1px solid var(--card-border);
+      background: linear-gradient(135deg, var(--accent-soft), var(--purple-soft));
+      color: var(--accent-strong);
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 0.82rem;
+      letter-spacing: 0.02em;
+    }
+    .card:hover .badge {
+      border-color: var(--card-border-hover);
+    }
+
+    .split { grid-template-columns: 0.85fr 1.15fr; align-items: start; }
+    .edu-item + .edu-item { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .edu-item h3, .role h3 { margin: 0 0 6px; font-size: 1.15rem; letter-spacing: -0.015em; line-height: 1.3; }
+    .meta { color: var(--accent-strong); font-size: 0.95rem; margin: 0 0 10px; line-height: 1.5; }
+    .role + .role { margin-top: 16px; }
+    .role {
+      padding-left: 16px;
+      border-left: 2px solid rgba(126, 176, 255, 0.55);
+    }
+    .role ul, .edu-item ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .role li + li, .edu-item li + li { margin-top: 6px; }
+
+    .skill-grid { grid-template-columns: repeat(2, 1fr); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .chip {
+      border: 1px solid var(--line);
+      background: var(--chip-bg);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-size: 0.95rem;
+    }
+
+    .interest-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .interest-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .interest-card:hover {
+      transform: translateY(-4px);
+      background: var(--card-hover);
+      border-color: var(--card-border-hover);
+      box-shadow: 0 16px 32px rgba(1, 6, 16, 0.3), 0 0 16px rgba(77, 163, 255, 0.12);
+    }
+    .interest-icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border: 1px solid var(--card-border);
+      margin-bottom: 16px;
+    }
+    .interest-icon svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .interest-card h3 { margin: 0 0 10px; font-size: 1.12rem; letter-spacing: -0.015em; line-height: 1.3; }
+    .interest-card p { margin: 0; color: var(--muted); line-height: 1.7; }
+
+    .contact-grid { grid-template-columns: 0.9fr 1.1fr; }
+    .contact-list { list-style: none; margin: 18px 0 0; padding: 0; }
+    .contact-list li { margin-top: 10px; }
+    .contact-list a { color: var(--accent-strong); }
+    label { display: block; font-size: 0.92rem; font-weight: 500; color: var(--muted); margin-bottom: 8px; }
+    input, textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: var(--input-bg);
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font: inherit;
+      margin-bottom: 12px;
+    }
+    input:focus, textarea:focus {
+      outline: 2px solid var(--focus);
+      border-color: transparent;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+    .form-note { color: var(--faint); font-size: 0.92rem; line-height: 1.6; margin: 12px 0 0; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--faint);
+      padding: 28px 0 36px;
+      font-size: 0.95rem;
+      background: var(--footer-bg);
+    }
+    .footer-inner {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 24px;
+      flex-wrap: wrap;
+    }
+    .footer-brand strong {
+      display: block;
+      color: var(--ink);
+      font-family: "Space Grotesk", Inter, sans-serif;
+      font-size: 1.05rem;
+      letter-spacing: 0.02em;
+    }
+    .footer-brand p {
+      margin: 4px 0 0;
+      color: var(--faint);
+      font-size: 0.92rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--accent-strong);
+      text-decoration: none;
+      background: var(--accent-soft);
+      transition: color 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease, background-color 0.28s ease;
+    }
+    .footer-links a:hover,
+    .footer-links a:focus-visible {
+      color: var(--ink);
+      border-color: var(--card-border-hover);
+      box-shadow: 0 0 16px rgba(77, 163, 255, 0.16);
+    }
+    .footer-links svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.show {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (max-width: 1100px) {
+      .interest-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 860px) {
+      .nav-tools { margin-left: auto; }
+      .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: var(--nav-h);
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        padding: 12px 16px 16px;
+        margin: 0;
+        background: var(--menu-bg);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 10px 14px;
+      }
+      .about-layout,
+      .about-grid,
+      .project-grid,
+      .split,
+      .skill-grid,
+      .interest-grid,
+      .contact-grid { grid-template-columns: 1fr; }
+      .profile-photo { justify-self: center; }
+      .profile-photo img { width: min(220px, 70vw); }
+      body { font-size: 1rem; }
+      .hero { padding: 32px 0 20px; }
+      .title {
+        min-height: 2.8em;
+        font-size: clamp(1.05rem, 4.7vw, 1.28rem);
+        overflow-wrap: break-word;
+      }
+      section { padding: 64px 0; }
+      .panel, .card, .interest-card { padding: 22px; }
+      .footer-inner { align-items: flex-start; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .nav-links a,
+      .footer-links a,
+      .theme-toggle,
+      .menu-btn .bars,
+      .menu-btn .bars::before,
+      .menu-btn .bars::after { transition: none; }
+      .reveal { transition: none; opacity: 1; transform: none; }
+      .card,
+      .interest-card { transition: none; }
+      .card:hover,
+      .interest-card:hover { transform: none; }
+      .hero-glow,
+      .caret { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">Umer <span>Aziz</span></a>
+      <ul id="site-nav" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#beyond">Beyond Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16.5 13.5A6.5 6.5 0 0 1 10.5 4 7 7 0 1 0 20 13.5a6.4 6.4 0 0 1-3.5 0z"></path>
+          </svg>
+        </button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="bars"></span>
+          <span class="sr">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <p class="eyebrow reveal">Washington, DC</p>
+      <h1 class="reveal">Umer Aziz</h1>
+      <p class="title reveal">
+        <span class="typed" id="typed-role" aria-hidden="true">AI Enthusiast</span><span class="caret" aria-hidden="true"></span>
+        <span class="sr" id="role-status">AI Enthusiast</span>
+      </p>
+      <p class="lede reveal">I use data, analytics, and artificial intelligence to help organizations make clearer business decisions. My background spans data analytics, database management, ESOP administration, and business operations.</p>
+      <div class="actions reveal">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <p class="section-kicker">About</p>
+      <h2>About Me</h2>
+      <div class="about-layout">
+        <figure class="profile-photo reveal">
+          <img src="profile.jpg" alt="Umer Aziz" width="600" height="600">
+        </figure>
+        <div class="about-grid">
+        <article class="panel reveal">
+          <p>I am currently pursuing a Master's in AI in Business and hold a bachelor's degree in Data Analytics and Business Administration from Augustana College. My professional experience includes data analytics, database management, ESOP administration, and business operations.</p>
+          <p>I am passionate about artificial intelligence, machine learning, and using data-driven solutions to solve business problems. In my work with retirement plans, that has meant careful recordkeeping, compliance testing, and turning operational data into reliable reporting.</p>
+        </article>
+        <aside class="panel facts reveal">
+          <div class="fact">
+            <strong>Focus</strong>
+            <span>AI for business, machine learning, and data analytics</span>
+          </div>
+          <div class="fact">
+            <strong>Education</strong>
+            <span>Master's in AI in Business, in progress</span>
+          </div>
+          <div class="fact">
+            <strong>Undergraduate</strong>
+            <span>B.A., Data Analytics & Business Administration, Augustana College</span>
+          </div>
+          <div class="fact">
+            <strong>Based in</strong>
+            <span>Washington, DC</span>
+          </div>
+        </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="section-kicker">Work</p>
+      <h2>Projects</h2>
+      <p class="section-intro">Academic projects in applied AI, workflow automation, and statistical analysis.</p>
+      <div class="project-grid">
+        <article class="card reveal">
+          <span class="tag">Academic project</span>
+          <h3>AI Event Concierge</h3>
+          <p>Developed an AI-powered event planning assistant that recommends vendors based on customer preferences, budget, availability, and capacity. Integrated retrieval-augmented generation (RAG), agentic workflows, eligibility checks, and simulated booking requests.</p>
+          <div class="spacer"></div>
+          <div class="badges">
+            <span class="badge">Dify</span>
+            <span class="badge">RAG</span>
+            <span class="badge">Generative AI</span>
+            <span class="badge">Prompt Engineering</span>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Academic project</span>
+          <h3>Automated Financial Reporting</h3>
+          <p>Built an automated workflow that generates daily financial portfolio reports, analyzes market conditions, and delivers reports through email without manual intervention.</p>
+          <div class="spacer"></div>
+          <div class="badges">
+            <span class="badge">Codex</span>
+            <span class="badge">AI Agents</span>
+            <span class="badge">Workflow Automation</span>
+            <span class="badge">Financial Analytics</span>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="tag">Academic project</span>
+          <h3>NYC Flight Delay Analysis</h3>
+          <p>Analyzed approximately 9,800 flights to determine how airlines and airports influence departure delays. Used statistical testing and regression analysis to identify significant factors and provide business recommendations.</p>
+          <div class="spacer"></div>
+          <div class="badges">
+            <span class="badge">R</span>
+            <span class="badge">ANOVA</span>
+            <span class="badge">Regression Analysis</span>
+            <span class="badge">Statistical Modeling</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <p class="section-kicker">Background</p>
+      <h2>Education and experience</h2>
+      <div class="split">
+        <div class="panel reveal">
+          <h3 style="margin-top:0">Education</h3>
+          <div class="edu-item">
+            <h3>Master's in AI in Business</h3>
+            <p class="meta">In progress</p>
+            <p style="color:var(--muted);margin:0">Course of study focused on applying artificial intelligence to business problems.</p>
+          </div>
+          <div class="edu-item">
+            <h3>Bachelor of Arts, Data Analytics & Business Administration</h3>
+            <p class="meta">Augustana College, Rock Island, IL · Aug 2019 – May 2023</p>
+            <ul>
+              <li>Concentration in Management Information Systems.</li>
+              <li>Dean’s List for four semesters.</li>
+            </ul>
+          </div>
+          <div class="edu-item">
+            <h3>Certificate of Retirement Plan Fundamentals</h3>
+            <p class="meta">American Society of Pension Professionals & Actuaries (ASPPA)</p>
+          </div>
+        </div>
+        <div class="reveal">
+          <article class="role panel">
+            <h3>Plan Consultant</h3>
+            <p class="meta">Community Financial System, Inc. · DeWitt, New York · Jan 2026 – July 2026</p>
+            <ul>
+              <li>Managed yearly administration of 401(k) and ESOP plans for 20 clients with plan assets over $100 million, including contributions, vesting, and distributions.</li>
+              <li>Reconciled plan accounts against investment activity, contributions, and loan transactions.</li>
+              <li>Supported compliance testing, including ADP/ACP, contribution and coverage limits, anti-abuse testing, and top-heavy testing.</li>
+            </ul>
+          </article>
+          <article class="role panel">
+            <h3>Employee Stock Ownership Plan Consultant</h3>
+            <p class="meta">Blue Ridge Associates · Charlottesville, Virginia · Aug 2023 – Jan 2026</p>
+            <ul>
+              <li>Prepared and filed annual Form 5500 filings for retirement plans.</li>
+              <li>Coordinated plan onboarding, account setup, and data migration with sponsors, trustees, and counsel.</li>
+              <li>Validated employee census data, cutting census preparation time by 25%.</li>
+            </ul>
+          </article>
+          <article class="role panel">
+            <h3>Earlier roles</h3>
+            <p class="meta">Tutoring, operations, teaching support, and residential life · 2022 – 2023</p>
+            <ul>
+              <li>Avid Tutor, Rock Island High School — mathematics and computer science, Jan 2023 – May 2023.</li>
+              <li>Operations Intern, Darling Ingredients Inc., Lynn Center, Illinois — accounts payable and receivable, and inventory records in Oracle ERP across three blending plants, Jun 2022 – Jan 2023.</li>
+              <li>Math Teacher Assistant, Augustana College — grading and weekly gradebook updates for a statistics course, Sept 2022 – Dec 2022.</li>
+              <li>Summer Resident Advisor, Augustana College — on-call coverage and dorm check-in, May 2022 – Sept 2022.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <p class="section-kicker">Capabilities</p>
+      <h2>Technical skills</h2>
+      <p class="section-intro">Tools and domains from my coursework and professional work. I am building further depth in machine learning and applied AI through my master’s studies.</p>
+      <div class="skill-grid">
+        <article class="panel reveal">
+          <h3 style="margin-top:0">Tools</h3>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">R</span>
+            <span class="chip">Microsoft Excel</span>
+            <span class="chip">VLOOKUP</span>
+            <span class="chip">Pivot tables</span>
+            <span class="chip">Macros</span>
+            <span class="chip">Power BI</span>
+          </div>
+        </article>
+        <article class="panel reveal">
+          <h3 style="margin-top:0">Practice areas</h3>
+          <div class="chips">
+            <span class="chip">Data analytics</span>
+            <span class="chip">Database management</span>
+            <span class="chip">ESOP administration</span>
+            <span class="chip">401(k) administration</span>
+            <span class="chip">Business operations</span>
+            <span class="chip">Compliance testing</span>
+            <span class="chip">Data visualization</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="beyond">
+      <p class="section-kicker">Personal</p>
+      <h2>Beyond Work</h2>
+      <p class="section-intro">Outside of analytics and AI, these are the interests that keep me active, curious, and connected.</p>
+      <div class="interest-grid">
+        <article class="interest-card reveal">
+          <div class="interest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.4 14.5 9.2 13.6 12.1h-3.2L9.5 9.2z"></path><path d="M12 3.1v4.3"></path><path d="M4.6 9.4 9.5 9.2"></path><path d="M19.4 9.4 14.5 9.2"></path><path d="M6.4 18.4 10.4 12.1"></path><path d="M17.6 18.4 13.6 12.1"></path></svg>
+          </div>
+          <h3>Soccer</h3>
+          <p>Soccer is one of the ways I stay active and enjoy time away from work.</p>
+        </article>
+        <article class="interest-card reveal">
+          <div class="interest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 8.5v7"></path><path d="M17 8.5v7"></path><path d="M4.5 10v4"></path><path d="M19.5 10v4"></path><path d="M7 12h10"></path></svg>
+          </div>
+          <h3>Fitness and working out</h3>
+          <p>Regular training helps me stay healthy, focused, and consistent in the rest of my day.</p>
+        </article>
+        <article class="interest-card reveal">
+          <div class="interest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"></path><circle cx="12" cy="11" r="2.2"></circle></svg>
+          </div>
+          <h3>Traveling and exploring new places</h3>
+          <p>I like visiting new places, seeing different surroundings, and learning from the experience.</p>
+        </article>
+        <article class="interest-card reveal">
+          <div class="interest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 11h14v2.5A5.5 5.5 0 0 1 13.5 19h-3A5.5 5.5 0 0 1 5 13.5z"></path><path d="M8 11V8.5"></path><path d="M12 11V7"></path><path d="M16 11V8.5"></path><path d="M4 20h16"></path></svg>
+          </div>
+          <h3>Cooking and exploring different cuisines</h3>
+          <p>Cooking is how I try new flavors and learn more about different cuisines.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <p class="section-kicker">Contact</p>
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <article class="panel reveal">
+          <p>For roles, projects, or questions about my work, email or call using the details below.</p>
+          <ul class="contact-list">
+            <li><a href="mailto:umeraziz2875@gmail.com">umeraziz2875@gmail.com</a></li>
+            <li><a href="tel:+13099489315">(309) 948-9315</a></li>
+            <li>Washington, DC</li>
+          </ul>
+        </article>
+        <form class="panel reveal" id="contact-form">
+          <label for="sender-name">Name</label>
+          <input id="sender-name" name="name" type="text" autocomplete="name" required>
+          <label for="sender-message">Message</label>
+          <textarea id="sender-message" name="message" required></textarea>
+          <button class="btn btn-primary" type="submit">Email Umer</button>
+          <p class="form-note">This opens your email app with the message addressed to umeraziz2875@gmail.com. Nothing is stored on this page.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Umer Aziz</strong>
+        <p>© 2026 Umer Aziz. All rights reserved.</p>
+      </div>
+      <nav class="footer-links" aria-label="Profile links">
+        <a href="https://github.com/Umeraziz-07" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.85.09-.67.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.04 10.04 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
+          </svg>
+          GitHub
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.querySelector(".theme-toggle");
+
+      function currentTheme() {
+        return root.getAttribute("data-theme") === "light" ? "light" : "dark";
+      }
+
+      function applyTheme(theme) {
+        if (theme === "light") root.setAttribute("data-theme", "light");
+        else root.removeAttribute("data-theme");
+        toggle.setAttribute("aria-label", theme === "light" ? "Switch to dark mode" : "Switch to light mode");
+        try { localStorage.setItem("theme", theme); } catch (e) {}
+      }
+
+      applyTheme(currentTheme());
+      toggle.addEventListener("click", function () {
+        applyTheme(currentTheme() === "light" ? "dark" : "light");
+      });
+
+      var revealItems = document.querySelectorAll(".reveal");
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        revealItems.forEach(function (item) { item.classList.add("show"); });
+      } else if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+        revealItems.forEach(function (item) { observer.observe(item); });
+      } else {
+        revealItems.forEach(function (item) { item.classList.add("show"); });
+      }
+
+      var button = document.querySelector(".menu-btn");
+      var nav = document.getElementById("site-nav");
+      var links = nav.querySelectorAll("a");
+
+      function setMenuOpen(open) {
+        nav.classList.toggle("open", open);
+        button.setAttribute("aria-expanded", open ? "true" : "false");
+      }
+
+      button.addEventListener("click", function () {
+        setMenuOpen(!nav.classList.contains("open"));
+      });
+
+      links.forEach(function (link) {
+        link.addEventListener("click", function () {
+          setMenuOpen(false);
+        });
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && nav.classList.contains("open")) {
+          setMenuOpen(false);
+          button.focus();
+        }
+      });
+
+      var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
+      function markCurrent() {
+        var marker = 140;
+        var currentId = "";
+        sections.forEach(function (section) {
+          var rect = section.getBoundingClientRect();
+          if (rect.top <= marker && rect.bottom > marker) currentId = section.id;
+        });
+        var atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+        if (atBottom) currentId = sections[sections.length - 1].id;
+        links.forEach(function (link) {
+          var isActive = currentId !== "" && link.getAttribute("href") === "#" + currentId;
+          link.classList.toggle("active", isActive);
+          if (isActive) link.setAttribute("aria-current", "true");
+          else link.removeAttribute("aria-current");
+        });
+      }
+      markCurrent();
+      window.addEventListener("scroll", markCurrent, { passive: true });
+      window.addEventListener("resize", function () {
+        if (window.innerWidth > 860) setMenuOpen(false);
+        markCurrent();
+      });
+
+      var roles = [
+        "AI Enthusiast",
+        "Data Analytics Professional",
+        "Aspiring Machine Learning Engineer"
+      ];
+      var typedRole = document.getElementById("typed-role");
+      var roleStatus = document.getElementById("role-status");
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var roleIndex = 0;
+      var charIndex = roles[0].length;
+      var deleting = true;
+
+      function setRoleText(text) {
+        typedRole.textContent = text;
+        roleStatus.textContent = text;
+      }
+
+      function tickRole() {
+        var current = roles[roleIndex];
+        if (!deleting) {
+          charIndex += 1;
+          setRoleText(current.slice(0, charIndex));
+          if (charIndex === current.length) {
+            deleting = true;
+            window.setTimeout(tickRole, 1600);
+            return;
+          }
+          window.setTimeout(tickRole, 70);
+          return;
+        }
+        charIndex -= 1;
+        setRoleText(current.slice(0, charIndex));
+        if (charIndex === 0) {
+          deleting = false;
+          roleIndex = (roleIndex + 1) % roles.length;
+          window.setTimeout(tickRole, 280);
+          return;
+        }
+        window.setTimeout(tickRole, 38);
+      }
+
+      if (reduceMotion) {
+        setRoleText(roles[0]);
+      } else {
+        window.setTimeout(tickRole, 1600);
+      }
+
+      var form = document.getElementById("contact-form");
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var name = document.getElementById("sender-name").value.trim();
+        var message = document.getElementById("sender-message").value.trim();
+        var body = "Name: " + name + "\n\n" + message;
+        window.location.href = "mailto:umeraziz2875@gmail.com?subject=" +
+          encodeURIComponent("Portfolio inquiry from " + name) +
+          "&body=" + encodeURIComponent(body);
+      });
+    })();
+  </script>
+</body>
+</html>
